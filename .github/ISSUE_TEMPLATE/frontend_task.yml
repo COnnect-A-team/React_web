@@ -1,0 +1,66 @@
+name: 프론트엔드 작업
+description: React_web의 웹 화면, UI, 사용자 흐름 작업을 제안합니다.
+title: "[Feature] "
+labels: ["enhancement"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 프론트엔드 작업 제안
+        웹 화면이나 사용자 인터페이스 작업 내용을 작성해주세요.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 작업 분야
+      description: 어떤 종류의 프론트엔드 작업인가요?
+      options:
+        - 페이지 및 UI
+        - 공통 컴포넌트
+        - 사용자 흐름
+        - 반응형 및 접근성
+        - 기타
+    validations:
+      required: true
+
+  - type: textarea
+    id: request
+    attributes:
+      label: 작업 내용
+      description: 만들거나 수정할 화면과 동작을 설명해주세요.
+      placeholder: 예: 이메일과 비밀번호를 입력하는 로그인 화면을 구현합니다.
+    validations:
+      required: true
+
+  - type: textarea
+    id: background
+    attributes:
+      label: 작업 배경
+      description: 이 작업이 필요한 이유나 해결하려는 문제를 알려주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: 완료 기준
+      description: 작업이 완료되었다고 판단할 기준을 적어주세요.
+      placeholder: |
+        - [ ] 화면 요소가 디자인 시안에 맞게 표시된다
+        - [ ] 모바일 화면에서도 레이아웃이 유지된다
+    validations:
+      required: true
+
+  - type: textarea
+    id: design_reference
+    attributes:
+      label: 디자인 및 참고 자료
+      description: Figma 링크, 스크린샷, 참고 링크를 첨부해주세요.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: 추가 정보
+      description: 담당 범위나 함께 확인할 사항이 있으면 적어주세요.
