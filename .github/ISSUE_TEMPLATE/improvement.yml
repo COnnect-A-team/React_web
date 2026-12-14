@@ -1,0 +1,39 @@
+name: 개선 제안
+description: 기존 기능을 더 편리하게 개선해주세요.
+title: "[Improvement] "
+labels: ["enhancement"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이슈를 등록할 때 오른쪽 사이드바에서 담당자 1명, `priority:*` 라벨 1개, `size:*` 라벨 1개를 지정해 주세요.
+
+  - type: textarea
+    id: current
+    attributes:
+      label: 현재 불편한 점
+      description: 현재 기능에서 불편하거나 아쉬운 점을 적어주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 개선 제안
+      description: 어떻게 바꾸면 좋을지 알려주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefit
+    attributes:
+      label: 기대 효과
+      description: 개선 후 사용자에게 어떤 도움이 되는지 적어주세요.
+
+  - type: textarea
+    id: reference
+    attributes:
+      label: 참고 자료
+      description: 디자인, 스크린샷, 참고 링크가 있으면 추가해주세요.

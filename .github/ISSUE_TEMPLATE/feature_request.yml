@@ -1,0 +1,51 @@
+name: 기능 제안
+description: 새로운 기능을 제안해주세요.
+title: "[Feature] "
+labels: ["type: feature"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이슈를 등록할 때 오른쪽 사이드바에서 담당자 1명, `priority:*` 라벨 1개, `size:*` 라벨 1개를 지정해 주세요.
+
+  - type: textarea
+    id: feature
+    attributes:
+      label: 제안하는 기능
+      description: 만들고 싶은 기능을 설명해주세요.
+      placeholder: "예: 음식 이름으로 영양 정보를 검색할 수 있는 기능"
+    validations:
+      required: true
+
+  - type: textarea
+    id: purpose
+    attributes:
+      label: 기능이 필요한 이유
+      description: 이 기능으로 해결하고 싶은 문제나 목적을 적어주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: requirements
+    attributes:
+      label: 요구사항
+      description: 필요한 동작을 항목으로 나눠 적어주세요.
+      placeholder: |
+        - [ ] 사용자가 검색어를 입력할 수 있습니다.
+        - [ ] 검색 결과를 목록으로 확인할 수 있습니다.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 완료 조건
+      description: 어떤 상태가 되면 기능이 완료된 것인지 적어주세요.
+
+  - type: textarea
+    id: reference
+    attributes:
+      label: 참고 사항
+      description: 관련 디자인, 화면, 링크 등 참고 자료가 있으면 추가해주세요.
