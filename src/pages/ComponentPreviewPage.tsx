@@ -1,5 +1,6 @@
 import Button from "../components/ui/Button";
 import TextField from "../components/ui/TextField";
+import SearchField from "../components/ui/SearchField";
 
 export default function ComponentPreviewPage() {
   return (
@@ -34,6 +35,17 @@ export default function ComponentPreviewPage() {
         <h2 className="mb-4 text-xl font-semibold">TextField</h2>
         <div className="max-w-[504px]">
           <TextField aria-label="그룹 이름" placeholder="그룹 이름을 입력해 주세요" />
+        </div>
+      </section>
+
+      <section className="mt-10">
+        <h2 className="mb-4 text-xl font-semibold">SearchField</h2>
+        <div className="flex flex-wrap gap-4">
+          <SearchField className="max-w-[320px]" aria-label="기본 검색" />
+          <SearchField className="max-w-[320px]" variant="Focused" aria-label="포커스 검색" />
+          <SearchField className="max-w-[320px]" defaultValue="서울우유" aria-label="입력된 검색" />
+          <SearchField className="max-w-[320px]" variant="Loading" aria-label="검색 중" />
+          <SearchField className="max-w-[320px]" variant="Disabled" aria-label="검색 불가" />
         </div>
       </section>
     </main>
