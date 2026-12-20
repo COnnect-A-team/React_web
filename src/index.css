@@ -16,11 +16,73 @@ body,
 
 body {
   min-height: 100vh;
-  background: #ffffff;
+  background: var(--bg-default);
+  color: var(--text-primary);
 }
 
 .blank-page {
   width: 100%;
   min-height: 100vh;
-  background: #ffffff;
+  background: var(--bg-default);
+}
+
+:root {
+  /* Primitives */
+  --green-900: #25341e;
+  --green-700: #3d792e;
+  --green-500: #94c443;
+  --green-50: #f1f7e9;
+
+  --neutral-950: #121713;
+  --neutral-900: #19211b;
+  --neutral-800: #252e29;
+  --neutral-700: #3d4a40;
+  --neutral-500: #78817b;
+  --neutral-400: #aab5ae;
+  --neutral-200: #E6EDE5;
+  --neutral-100: #EEF1ED;
+  --neutral-50: #F8F8F8;
+  --neutral-0: #FFFFFF;
+
+  --nutrient-carbohydrate: #E5B34F;
+  --nutrient-protein: #6495D9;
+  --nutrient-fat: #E8955B ;
+  --nutrient-calcium: #9B8AD4;
+  --nutrient-sodium: #8D9DB5;
+  --nutrient-fiber: #69B69A;
+  --nutrient-cholesterol: #B59A76;
+  --nutrient-saturated-fat: #C87959;
+  --nutrient-trans-fat: #9E6B8E;
+  --nutrient-sugar: #D98BA6;
+
+    /* Semantic - Light */
+  --bg-default: var(--neutral-0);
+  --bg-surface: var(--neutral-0);
+  --bg-subtle: var(--neutral-50);
+
+  --text-primary: var(--neutral-900);
+  --text-secondary: var(--neutral-500);
+
+  --border-default: var(--neutral-200);
+
+  --state-selected-bg: var(--green-50);
+  --state-error: #c74646;
+
+  --action-primary: var(--green-500);
+  --action-on-primary: var(--neutral-900);
+}
+
+/* Semantic - Dark */
+[data-theme="dark"] {
+  --bg-default: var(--neutral-950);
+  --bg-surface: var(--neutral-900);
+  --bg-subtle: var(--neutral-800);
+
+  --text-primary: var(--neutral-50);
+  --text-secondary: var(--neutral-400);
+
+  --border-default: var(--neutral-700);
+
+  --state-selected-bg: var(--green-900);
+  --state-error: #f07878;
 }
