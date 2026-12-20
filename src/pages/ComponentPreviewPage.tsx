@@ -1,4 +1,5 @@
 import Button from "../components/ui/Button";
+import TextField from "../components/ui/TextField";
 
 export default function ComponentPreviewPage() {
   return (
@@ -27,6 +28,13 @@ export default function ComponentPreviewPage() {
             </div>
           </div>
         ))}
+      </section>
+
+      <section className="mt-10">
+        <h2 className="mb-4 text-xl font-semibold">TextField</h2>
+        <div className="max-w-[504px]">
+          <TextField aria-label="그룹 이름" placeholder="그룹 이름을 입력해 주세요" />
+        </div>
       </section>
     </main>
   );
