@@ -1,8 +1,16 @@
 import Button from "../components/ui/Button";
 import TextField from "../components/ui/TextField";
 import SearchField from "../components/ui/SearchField";
+import Header from "@/components/ui/Header";
 
 export default function ComponentPreviewPage() {
+  const headerStates = [
+    { label: "홈 선택", path: "/" },
+    { label: "식품 검색 선택", path: "/search" },
+    { label: "보관함 선택", path: "/archive" },
+    { label: "즐겨찾기 선택", path: "/favorites" },
+    { label: "마이페이지 선택", path: "/mypage" },
+  ];
   return (
     <main className="min-h-screen p-10">
       <h1 className="mb-8 text-2xl font-bold">Component Preview</h1>
@@ -47,6 +55,17 @@ export default function ComponentPreviewPage() {
           <SearchField className="max-w-[320px]" variant="Loading" aria-label="검색 중" />
           <SearchField className="max-w-[320px]" variant="Disabled" aria-label="검색 불가" />
         </div>
+      </section>
+
+      <section className="mt-10">
+        <h2 className="mb-4 text-xl font-semibold">Header</h2>
+
+        {headerStates.map(({ label, path }) => (
+          <div key={path} className="mb-8">
+            <h3 className="mb-4 font-semibold">{label}</h3>
+            <Header activeMenu={path} />
+          </div>
+        ))}
       </section>
     </main>
   );
