@@ -46,7 +46,13 @@ function Button({
       {...props}
       type={type}
       disabled={isInactive}
-      className={`inline-flex items-center justify-center px-[14px] rounded-[12px] text-[14px] font-medium leading-[21px] ${sizeClasses[size]} ${colorClass} ${textClass}`}
+      className={`inline-flex items-center justify-center
+  px-[14px] rounded-[12px]
+  text-[14px] font-medium leading-[21px]
+  ${sizeClasses[size]} ${colorClass} ${textClass}
+  enabled:cursor-pointer disabled:cursor-not-allowed
+  enabled:hover:brightness-95 transition-[filter] duration-150
+`}
     >
       {loading ? "불러오는 중…" : children}
     </button>
